@@ -1,0 +1,11 @@
+# Material original y referencias privadas: no publicar ni versionar
+referencias/
+
+# Artefactos de editor / sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Herramientas de desarrollo (no necesarias en producción)
+node_modules/

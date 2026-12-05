@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Configurar cuando se confirme el dominio definitivo:
+# Sitemap: https://TU-DOMINIO/sitemap.xml
